@@ -116,7 +116,7 @@
 
 ## Source Separation
 
-- [RemoveVocals](https://removevocals.app/) - Free browser-based vocal removal from audio.
+- [RemoveVocals](https://removevocals.app/) ![free](https://img.shields.io/badge/free-1a4731?style=flat-square) - Free browser-based vocal removal from audio.
 
 - [TuneFlow](https://tuneflow.com/) ![free](https://img.shields.io/badge/free-1a4731?style=flat-square) - A free DAW offering high quality vocal, drums, melody, bass stem separation, all-in-one audio separation, editing and vocal/instrument to MIDI transcription.
 - [Spliter.ai](https://splitter.ai/) ![freemium](https://img.shields.io/badge/freemium-4a3500?style=flat-square) - AI Audio Processing.
