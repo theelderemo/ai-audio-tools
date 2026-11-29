@@ -260,6 +260,7 @@
 - [Amberscript](https://www.amberscript.com/en/) ![freemium](https://img.shields.io/badge/freemium-4a3500?style=flat-square) - SaaS solutions that automatically transform audio and video into text and subtitles using speech recognition.
 - [Speaksee](https://speak-see.com/) - Live captions what's being said during in-person group meetings.
 - [Speechmatics](https://www.speechmatics.com/) ![api](https://img.shields.io/badge/API-0d2b45?style=flat-square) ![enterprise](https://img.shields.io/badge/enterprise-2a1a55?style=flat-square) - Autonomous Speech Recognition technology that understands every voice.
+- [Record to Notes](https://recordtonotes.com/) ![freemium](https://img.shields.io/badge/freemium-4a3500?style=flat-square) - Transcribes audio and video in the browser on-device, with an optional paid cloud service.
 - [sonix](https://sonix.ai/) ![freemium](https://img.shields.io/badge/freemium-4a3500?style=flat-square) - Automated transcription in 35+ languages.
 - [Picovoice](https://picovoice.ai/) ![freemium](https://img.shields.io/badge/freemium-4a3500?style=flat-square) ![api](https://img.shields.io/badge/API-0d2b45?style=flat-square) ![open-source](https://img.shields.io/badge/open--source-4a2800?style=flat-square) - End-to-end Edge Voice AI, on-device voice recognition.
 - [BoldVoice](https://www.boldvoice.com/) ![paid](https://img.shields.io/badge/paid-5c1a1a?style=flat-square) - Speak English clearly and confidently.
