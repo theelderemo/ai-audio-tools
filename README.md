@@ -51,6 +51,7 @@
 ---
 
 ## Creation & Production
+- [SFXMint](https://sfxmint.com/) - Free CC0 AI-generated sound effects for apps, games, and videos.
 
 - [VRS/A](https://vrsa.app) ![freemium](https://img.shields.io/badge/freemium-4a3500?style=flat-square) - AI-powered lyric writing and music production workstation with multi-model Ghostwriter, Suno integration via browser extension, audio analysis, album art generation, and VRSA Studio (studio.vrsa.app) for a dedicated production environment.
 - [Suno](https://suno.com/) ![freemium](https://img.shields.io/badge/freemium-4a3500?style=flat-square) - Generative AI music creation platform that allows users to create full songs, including vocals and instrumentation, from text prompts.
