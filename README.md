@@ -93,6 +93,7 @@
 - [SongUp AI](https://www.songupai.com) ![freemium](https://img.shields.io/badge/freemium-4a3500?style=flat-square) ![api](https://img.shields.io/badge/API-0d2b45?style=flat-square) - Web app that writes and sings full songs with vocals in 76 languages from a prompt, your own lyrics or a hummed melody, plus free browser tools for mastering, auto-tune and key/BPM detection.
 - [Aimusicgen](https://aimusicgen.app) ![freemium](https://img.shields.io/badge/freemium-4a3500?style=flat-square) - Browser-based song generator that turns a text description or your own lyrics into a full track with vocals or an instrumental, plus a lyrics generator and an AI song cover tool.
 - [BeatMusic](https://beatmusic.ai) ![freemium](https://img.shields.io/badge/freemium-4a3500?style=flat-square) - AI song maker that turns a short text idea or your own lyrics into a full song with vocals.
+- [Make Me Rap](https://makemerap.com/) ![freemium](https://img.shields.io/badge/freemium-4a3500?style=flat-square) - Browser AI rap music video generator turning portraits and lyrics into lip-synced rap videos, alongside a free online BPM counter and rap songwriting/rhyme guides.
 
 [↑ Back to top](#quick-navigation)
 
