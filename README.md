@@ -198,6 +198,7 @@
 - [Podcastle](https://podcastle.ai/) ![freemium](https://img.shields.io/badge/freemium-4a3500?style=flat-square) - Studio-quality recording, AI-powered editing, and seamless exporting.
 - [cleanvoice](https://cleanvoice.ai/) ![freemium](https://img.shields.io/badge/freemium-4a3500?style=flat-square) - Removes filler sounds, stuttering and mouth sounds from your podcast or audio recording.
 - [Super Hi-Fi](https://www.superhifi.com/) ![enterprise](https://img.shields.io/badge/enterprise-2a1a55?style=flat-square) - Artificial Intelligence Powered Music Experiences.
+- [PodAnswer](https://podanswer.com) ![freemium](https://img.shields.io/badge/freemium-4a3500?style=flat-square) - Transcribes podcast episodes and turns the moments that answer a question into readable pages, each quote timestamped back to the audio.
 
 [↑ Back to top](#quick-navigation)
 
