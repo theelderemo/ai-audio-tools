@@ -58,6 +58,7 @@
 - [Sonauto](https://sonauto.ai/Home) ![freemium](https://img.shields.io/badge/freemium-4a3500?style=flat-square) - Create hit songs with AI.
 - [Microphone Studio](https://microphonestudio.app) ![freemium](https://img.shields.io/badge/freemium-4a3500?style=flat-square) - Multi-track recording without expensive studio equipment.
 - [TuneFlow](https://tuneflow.com/) ![free](https://img.shields.io/badge/free-1a4731?style=flat-square) ![open-source](https://img.shields.io/badge/open--source-4a2800?style=flat-square) - Generate lyrics, melody, drum beats and more, while editing and mixing like any professional DAW.
+- [Personalized Songs](https://personalizedsongs.app/) ![freemium](https://img.shields.io/badge/freemium-4a3500?style=flat-square) - Turns a name and a few shared memories into an original personalized song gift; lyrics are free and editable, a 90-second sung preview is usually free, full song $5.99 once.
 - [CassetteAI](https://cassetteAI.com) ![freemium](https://img.shields.io/badge/freemium-4a3500?style=flat-square) - AI powered music production platform: make lyrics, beats & vocals with AI then mix & publish straight from Cassette.
 - [AIVA](https://www.aiva.ai) ![freemium](https://img.shields.io/badge/freemium-4a3500?style=flat-square) - The Artificial Intelligence composing emotional soundtrack music.
 - [beatoven.ai](https://www.beatoven.ai) ![freemium](https://img.shields.io/badge/freemium-4a3500?style=flat-square) - A simplified music creation tool that helps you create music for your videos and podcasts.
@@ -288,6 +289,7 @@
 - [dubverse](https://dubverse.ai) ![freemium](https://img.shields.io/badge/freemium-4a3500?style=flat-square) - Make your content multilingual at a click of a button and reach more people.
 - [Resemble.ai](https://www.resemble.ai) ![freemium](https://img.shields.io/badge/freemium-4a3500?style=flat-square) ![api](https://img.shields.io/badge/API-0d2b45?style=flat-square) - Generate AI Voices that sound real.
 - [Respeecher](https://www.respeecher.com) ![paid](https://img.shields.io/badge/paid-5c1a1a?style=flat-square) - Voice Cloning for Content Creators.
+- [Santa Call](https://santacall.app/) ![freemium](https://img.shields.io/badge/freemium-4a3500?style=flat-square) - Prerecorded AI Santa voice message that says a child's first name; free preview without sign-up, downloadable WAV from $5.99, English and Spanish.
 - [AssemblyAI](https://www.assemblyai.com) ![freemium](https://img.shields.io/badge/freemium-4a3500?style=flat-square) ![api](https://img.shields.io/badge/API-0d2b45?style=flat-square) - Transcribe and understand audio with a single AI-powered API.
 - [WellSaid](https://wellsaidlabs.com/) ![paid](https://img.shields.io/badge/paid-5c1a1a?style=flat-square) - Text-to-speech technology that creates life-like synthetic voices, from the voices of real people.
 - [Deepsync](https://deepsync.co/) - Generate audio content that exactly sounds like you.
