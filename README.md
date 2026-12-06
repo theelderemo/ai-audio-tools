@@ -119,6 +119,7 @@
 
 ## Source Separation
 
+- [RemoveBackgroundMusic](https://removebackgroundmusic.com/) ![freemium](https://img.shields.io/badge/freemium-4a3500?style=flat-square) - Reduces background music in authorized recordings, with short previews to check retained speech and scene sounds before paid full processing.
 - [TuneFlow](https://tuneflow.com/) ![free](https://img.shields.io/badge/free-1a4731?style=flat-square) - A free DAW offering high quality vocal, drums, melody, bass stem separation, all-in-one audio separation, editing and vocal/instrument to MIDI transcription.
 - [Spliter.ai](https://splitter.ai/) ![freemium](https://img.shields.io/badge/freemium-4a3500?style=flat-square) - AI Audio Processing.
 - [Gaudio](https://www.gaudiolab.com/) ![enterprise](https://img.shields.io/badge/enterprise-2a1a55?style=flat-square) ![api](https://img.shields.io/badge/API-0d2b45?style=flat-square) - Redefine your audio experience in music/video streaming and virtual/augmented reality.
