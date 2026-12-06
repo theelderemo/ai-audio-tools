@@ -193,6 +193,7 @@ export const CATS = [
 { n: "Amberscript", u: "https://www.amberscript.com/en/", b: ["fm"], d: "SaaS solutions that automatically transform audio and video into text and subtitles using speech recognition." },
 { n: "Speaksee", u: "https://speak-see.com/", b: [], d: "Live captions what's being said during in-person group meetings." },
 { n: "Speechmatics", u: "https://www.speechmatics.com/", b: ["api","ent"], d: "Autonomous Speech Recognition technology that understands every voice." },
+{ n: "Record to Notes", u: "https://recordtonotes.com/", b: ["fm"], d: "Transcribes audio and video in the browser on-device, with an optional paid cloud service." },
 { n: "sonix", u: "https://sonix.ai/", b: ["fm"], d: "Automated transcription in 35+ languages." },
 { n: "Picovoice", u: "https://picovoice.ai/", b: ["fm","api","os"], d: "End-to-end Edge Voice AI, on-device voice recognition." },
 { n: "BoldVoice", u: "https://www.boldvoice.com/", b: ["p"], d: "Speak English clearly and confidently." },
