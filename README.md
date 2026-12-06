@@ -229,6 +229,7 @@
 
 ## Enhancement & Manipulation
 
+- [AI Lyrics Changer](https://ailyricschanger.com/) ![freemium](https://img.shields.io/badge/freemium-4a3500?style=flat-square) - Edits selected sung words in authorized recordings, with a limited listening preview and paid full-track exports.
 - [Meaning](https://www.meaning.team/) - Streaming real-time voice and accent conversion.
 - [VideoDubber](https://videodubber.ai/) ![freemium](https://img.shields.io/badge/freemium-4a3500?style=flat-square) - Translating video/audio through voice cloning and accent conversion in 150+ languages.
 - [krisp](https://krisp.ai/) ![freemium](https://img.shields.io/badge/freemium-4a3500?style=flat-square) - An AI-powered software solution for effective online meetings.
