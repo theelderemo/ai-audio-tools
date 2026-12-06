@@ -61,7 +61,8 @@ export const CATS = [
 { n: "Tunely", u: "https://tunelyai.com", b: ["fm"], d: "Text-to-song generator that turns a one-line description or your own lyrics into a full song with vocals and synced lyrics, plus remix tools to add vocals to your own beat or re-sing a song in another language." },
 { n: "SongUp AI", u: "https://www.songupai.com", b: ["fm","api"], d: "Web app that writes and sings full songs with vocals in 76 languages from a prompt, your own lyrics or a hummed melody, plus free browser tools for mastering, auto-tune and key/BPM detection." },
 { n: "Aimusicgen", u: "https://aimusicgen.app", b: ["fm"], d: "Browser-based song generator that turns a text description or your own lyrics into a full track with vocals or an instrumental, plus a lyrics generator and an AI song cover tool." },
-{ n: "BeatMusic", u: "https://beatmusic.ai", b: ["fm"], d: "AI song maker that turns a short text idea or your own lyrics into a full song with vocals." }
+{ n: "BeatMusic", u: "https://beatmusic.ai", b: ["fm"], d: "AI song maker that turns a short text idea or your own lyrics into a full song with vocals." },
+{ n: "Songifted", u: "https://songifted.com/", b: ["p"], d: "Uses personal memories and a recipient’s name to write lyrics for review and sing a gift song, with an eligible first-time preview and paid full recordings." }
 ]},
 { id: "lyrics", name: "Lyric Writing & Songwriting", tools: [
 { n: "VRS/A", u: "https://vrsa.app", b: ["fm"], d: "AI-powered lyric writing and music production workstation with multi-model Ghostwriter, Suno integration via browser extension, audio analysis, album art generation, and VRSA Studio." },
