@@ -206,7 +206,8 @@ export const CATS = [
 { n: "akou", u: "https://github.com/GeiserX/akou", b: ["f","os"], d: "Records calls and meetings on an Apple silicon Mac and transcribes them on the machine with speaker labels, and also runs as a self-hosted transcription server." },
 { n: "Yap Audio to Text", u: "https://yapapp.cc/audio-to-text", b: ["f"], d: "Transcribes audio and video files to text or SRT and VTT subtitles right in the browser, so the files are never uploaded." },
 { n: "GetYouTubeTranscript", u: "https://getyoutubetranscript.com", b: ["fm","api"], d: "Turns the captions of a YouTube video into a timestamped transcript with TXT, SRT or VTT export, translation and AI summaries." },
-{ n: "VoiceVibe", u: "https://voicevibe.ai/", b: ["fm"], d: "Voice assistant for Windows, macOS and Linux (X11) that types what you say into any app, reads text aloud and passes spoken requests to AI chats or agents." }
+{ n: "VoiceVibe", u: "https://voicevibe.ai/", b: ["fm"], d: "Voice assistant for Windows, macOS and Linux (X11) that types what you say into any app, reads text aloud and passes spoken requests to AI chats or agents." },
+{ n: "Knovum", u: "https://github.com/madebyzan/knovum", b: ["f","os"], d: "Desktop workspace that transcribes recordings and video on the machine with Whisper and speaker labels, then turns the transcript into notes, subtitles and voiceovers." }
 ]},
 { id: "tts", name: "Speech — Synthesis (TTS)", tools: [
 { n: "Aflorithmic", u: "https://www.aflorithmic.ai", b: ["p","api"], d: "Professional audio, voice, sound and music to scale." },
