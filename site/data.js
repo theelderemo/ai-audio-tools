@@ -92,7 +92,8 @@ export const CATS = [
 { n: "Vocal Separator", u: "https://vocalseparator.com/", b: ["fm"], d: "Splits audio into vocal/instrumental or four WAV stems for practice, with an anonymous daily free allowance and optional prepaid minutes." },
 { n: "MuzLab", u: "https://muzlab.co/", b: ["fm"], d: "Remove vocals from songs and split drums, bass and other instruments out of music." },
 { n: "Fadr", u: "https://fadr.com/", b: ["fm"], d: "Remove stems, convert to MIDI, and create high-quality remixes and mashups using AI tools." },
-{ n: "Saturalabs", u: "https://www.saturalabs.com/", b: ["p"], d: "Uses text prompts to separate a voice, instrument, or sound effect in audio or video, producing a target track and the remaining mix." }
+{ n: "Saturalabs", u: "https://www.saturalabs.com/", b: ["p"], d: "Uses text prompts to separate a voice, instrument, or sound effect in audio or video, producing a target track and the remaining mix." },
+{ n: "dojotool Vocal Remover", u: "https://dojotool.com/audio/vocal-remover", b: ["f"], d: "Splits a song into an instrumental and an acapella in the browser with the UVR-MDX-NET Voc_FT model, so the file is never uploaded and no account is needed." }
 ]},
 { id: "mastering", name: "Mastering, Mixing & Production Analysis", tools: [
 { n: "Echoteka", u: "https://echoteka.ai", b: ["fm"], d: "Online mastering for AI-generated and home-recorded tracks that removes generator artifacts, hits a streaming loudness target and gives one free master a day." },
