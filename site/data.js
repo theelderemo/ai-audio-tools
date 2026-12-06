@@ -104,6 +104,7 @@ export const CATS = [
 { n: "SoundBoost AI", u: "https://soundboostai.com/", b: ["fm"], d: "AI music mastering platform with goal-based controls — specify targets like loudness, warmth, or punch and the engine applies processing automatically." }
 ]},
 { id: "plugins", name: "Plugins & Sample Tools", tools: [
+{ n: "ArkheOS VST Creator", u: "https://arkheos.ai/vst-creator/", b: ["p"], d: "Windows desktop app that uses AI to design, build and revise VST3 plugins and audition revisions against the original build." },
 { n: "DD Shooter", u: "https://www.sonolisk.com/", b: ["fm","p","vst"], d: "AI-powered drum sample generator using text-conditioned diffusion models to create realistic isolated drum hits with control over drum type, genre, and timbral characteristics." },
 { n: "Samplab", u: "https://samplab.com/", b: ["p","vst"], d: "AI VST plugin for granular audio sample editing, enabling note-level pitch manipulation of polyphonic audio with automatic chord progression detection." },
 { n: "Slooply", u: "https://slooply.com/", b: ["fm"], d: "AI-powered sample discovery platform with similarity search, mood/key/BPM filtering, MIDI export, and direct drag-and-drop DAW integration." },
