@@ -279,6 +279,7 @@
 - [GetYouTubeTranscript](https://getyoutubetranscript.com) ![freemium](https://img.shields.io/badge/freemium-4a3500?style=flat-square) ![api](https://img.shields.io/badge/API-0d2b45?style=flat-square) - Turns the captions of a YouTube video into a timestamped transcript with TXT, SRT or VTT export, translation and AI summaries.
 - [VoiceVibe](https://voicevibe.ai/) ![freemium](https://img.shields.io/badge/freemium-4a3500?style=flat-square) - Voice assistant for Windows, macOS and Linux (X11) that types what you say into any app, reads text aloud and passes spoken requests to AI chats or agents.
 - [Knovum](https://github.com/madebyzan/knovum) ![free](https://img.shields.io/badge/free-1a4731?style=flat-square) ![open-source](https://img.shields.io/badge/open--source-4a2800?style=flat-square) - Desktop workspace that transcribes recordings and video on the machine with Whisper and speaker labels, then turns the transcript into notes, subtitles and voiceovers.
+- [Stenografista](https://github.com/pantafive/stenografista) ![free](https://img.shields.io/badge/free-1a4731?style=flat-square) ![open-source](https://img.shields.io/badge/open--source-4a2800?style=flat-square) - Mac call recorder that transcribes calls, labels speakers and writes summaries with local models, so audio never leaves the computer.
 
 [↑ Back to top](#quick-navigation)
 
