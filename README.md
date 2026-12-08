@@ -175,6 +175,7 @@
 - [hoopr](https://www.hoopr.ai) ![paid](https://img.shields.io/badge/paid-5c1a1a?style=flat-square) - Find the best music, tell better stories, grow your audience.
 - [Pex](https://www.pex.com) ![enterprise](https://img.shields.io/badge/enterprise-2a1a55?style=flat-square) ![api](https://img.shields.io/badge/API-0d2b45?style=flat-square) - Music identification and copyright compliance. Audio fingerprinting, cover song identification in large scale.
 - [Is This Song AI](https://isthissongai.app/) ![freemium](https://img.shields.io/badge/freemium-4a3500?style=flat-square) - Checks whether a song was likely made with an AI music generator such as Suno or Udio from a Spotify, Apple Music, Deezer or YouTube link, a song title or an uploaded audio file, and returns Likely AI, Unclear or Likely human with the reasons.
+- [Suno Checker](https://sunochecker.com/en/) ![freemium](https://img.shields.io/badge/freemium-4a3500?style=flat-square) - Free AI music detector: checks an audio file, a recording of the computer's audio, or a SoundCloud, YouTube, TikTok or Spotify link for signs of AI generation, marks the AI intervals in ten-second windows and estimates whether Suno (and which version) or Udio made it. Three songs a day free without an account.
 - [DescribeMusic Music Analyzer](https://describemusic.net/analyze/) ![freemium](https://img.shields.io/badge/freemium-4a3500?style=flat-square) - Upload a track to get a written description of its genre, mood, instruments, BPM and key, plus metadata tags.
 
 [↑ Back to top](#quick-navigation)
