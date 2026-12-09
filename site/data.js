@@ -61,12 +61,15 @@ export const CATS = [
 { n: "Tunely", u: "https://tunelyai.com", b: ["fm"], d: "Text-to-song generator that turns a one-line description or your own lyrics into a full song with vocals and synced lyrics, plus remix tools to add vocals to your own beat or re-sing a song in another language." },
 { n: "SongUp AI", u: "https://www.songupai.com", b: ["fm","api"], d: "Web app that writes and sings full songs with vocals in 76 languages from a prompt, your own lyrics or a hummed melody, plus free browser tools for mastering, auto-tune and key/BPM detection." },
 { n: "Aimusicgen", u: "https://aimusicgen.app", b: ["fm"], d: "Browser-based song generator that turns a text description or your own lyrics into a full track with vocals or an instrumental, plus a lyrics generator and an AI song cover tool." },
-{ n: "BeatMusic", u: "https://beatmusic.ai", b: ["fm"], d: "AI song maker that turns a short text idea or your own lyrics into a full song with vocals." }
+{ n: "BeatMusic", u: "https://beatmusic.ai", b: ["fm"], d: "AI song maker that turns a short text idea or your own lyrics into a full song with vocals." },
+{ n: "Songifted", u: "https://songifted.com/", b: ["p"], d: "Uses personal memories and a recipient’s name to write lyrics for review and sing a gift song, with an eligible first-time preview and paid full recordings." }
 ]},
 { id: "lyrics", name: "Lyric Writing & Songwriting", tools: [
 { n: "VRS/A", u: "https://vrsa.app", b: ["fm"], d: "AI-powered lyric writing and music production workstation with multi-model Ghostwriter, Suno integration via browser extension, audio analysis, album art generation, and VRSA Studio." },
 { n: "Lyric Studio", u: "https://www.lyricstudio.co/", b: ["fm"], d: "Mobile-first AI songwriting ecosystem with a lyric editor, AI-generated verse/chorus drafts, rhyme suggestions, and song organization tools." },
-{ n: "LyricsGift", u: "https://lyricsgift.com", b: ["p"], d: "Web service that writes a personalised AI-generated song from a short story about someone, with every lyric shown for approval before the music is made; sold per song, with free samples to listen to first." }
+{ n: "Punchline", u: "https://punchline.fm", b: ["fm"], d: "Browser rap studio that pairs rhyme and syllable suggestions with a 16-step drum machine and in-browser vocal recording, then exports vertical lyric clips; the writing and drum tools are free and AI song generation uses credits." },
+{ n: "LyricsGift", u: "https://lyricsgift.com", b: ["p"], d: "Web service that writes a personalised AI-generated song from a short story about someone, with every lyric shown for approval before the music is made; sold per song, with free samples to listen to first." },
+{ n: "MakeItRap", u: "https://makeitrap.com/", b: ["fm"], d: "Offers a free rap lyric editor and generates paid, template-based rap videos from a name and portrait." }
 ]},
 { id: "voice", name: "AI Voice & Cover Generation", tools: [
 { n: "Jammable", u: "https://www.jammable.com", b: ["fm"], d: "(formerly Voicify AI) AI song cover generator with 22,000+ community-uploaded voice models and custom voice cloning from 10 minutes of audio." },
@@ -92,7 +95,8 @@ export const CATS = [
 { n: "Vocal Separator", u: "https://vocalseparator.com/", b: ["fm"], d: "Splits audio into vocal/instrumental or four WAV stems for practice, with an anonymous daily free allowance and optional prepaid minutes." },
 { n: "MuzLab", u: "https://muzlab.co/", b: ["fm"], d: "Remove vocals from songs and split drums, bass and other instruments out of music." },
 { n: "Fadr", u: "https://fadr.com/", b: ["fm"], d: "Remove stems, convert to MIDI, and create high-quality remixes and mashups using AI tools." },
-{ n: "Saturalabs", u: "https://www.saturalabs.com/", b: ["p"], d: "Uses text prompts to separate a voice, instrument, or sound effect in audio or video, producing a target track and the remaining mix." }
+{ n: "Saturalabs", u: "https://www.saturalabs.com/", b: ["p"], d: "Uses text prompts to separate a voice, instrument, or sound effect in audio or video, producing a target track and the remaining mix." },
+{ n: "dojotool Vocal Remover", u: "https://dojotool.com/audio/vocal-remover", b: ["f"], d: "Splits a song into an instrumental and an acapella in the browser with the UVR-MDX-NET Voc_FT model, so the file is never uploaded and no account is needed." }
 ]},
 { id: "mastering", name: "Mastering, Mixing & Production Analysis", tools: [
 { n: "Echoteka", u: "https://echoteka.ai", b: ["fm"], d: "Online mastering for AI-generated and home-recorded tracks that removes generator artifacts, hits a streaming loudness target and gives one free master a day." },
@@ -100,6 +104,7 @@ export const CATS = [
 { n: "SoundBoost AI", u: "https://soundboostai.com/", b: ["fm"], d: "AI music mastering platform with goal-based controls — specify targets like loudness, warmth, or punch and the engine applies processing automatically." }
 ]},
 { id: "plugins", name: "Plugins & Sample Tools", tools: [
+{ n: "ArkheOS VST Creator", u: "https://arkheos.ai/vst-creator/", b: ["p"], d: "Windows desktop app that uses AI to design, build and revise VST3 plugins and audition revisions against the original build." },
 { n: "DD Shooter", u: "https://www.sonolisk.com/", b: ["fm","p","vst"], d: "AI-powered drum sample generator using text-conditioned diffusion models to create realistic isolated drum hits with control over drum type, genre, and timbral characteristics." },
 { n: "Samplab", u: "https://samplab.com/", b: ["p","vst"], d: "AI VST plugin for granular audio sample editing, enabling note-level pitch manipulation of polyphonic audio with automatic chord progression detection." },
 { n: "Slooply", u: "https://slooply.com/", b: ["fm"], d: "AI-powered sample discovery platform with similarity search, mood/key/BPM filtering, MIDI export, and direct drag-and-drop DAW integration." },
@@ -189,6 +194,7 @@ export const CATS = [
 { n: "Amberscript", u: "https://www.amberscript.com/en/", b: ["fm"], d: "SaaS solutions that automatically transform audio and video into text and subtitles using speech recognition." },
 { n: "Speaksee", u: "https://speak-see.com/", b: [], d: "Live captions what's being said during in-person group meetings." },
 { n: "Speechmatics", u: "https://www.speechmatics.com/", b: ["api","ent"], d: "Autonomous Speech Recognition technology that understands every voice." },
+{ n: "Record to Notes", u: "https://recordtonotes.com/", b: ["fm"], d: "Transcribes audio and video in the browser on-device, with an optional paid cloud service." },
 { n: "sonix", u: "https://sonix.ai/", b: ["fm"], d: "Automated transcription in 35+ languages." },
 { n: "Picovoice", u: "https://picovoice.ai/", b: ["fm","api","os"], d: "End-to-end Edge Voice AI, on-device voice recognition." },
 { n: "BoldVoice", u: "https://www.boldvoice.com/", b: ["p"], d: "Speak English clearly and confidently." },
@@ -200,7 +206,8 @@ export const CATS = [
 { n: "akou", u: "https://github.com/GeiserX/akou", b: ["f","os"], d: "Records calls and meetings on an Apple silicon Mac and transcribes them on the machine with speaker labels, and also runs as a self-hosted transcription server." },
 { n: "Yap Audio to Text", u: "https://yapapp.cc/audio-to-text", b: ["f"], d: "Transcribes audio and video files to text or SRT and VTT subtitles right in the browser, so the files are never uploaded." },
 { n: "GetYouTubeTranscript", u: "https://getyoutubetranscript.com", b: ["fm","api"], d: "Turns the captions of a YouTube video into a timestamped transcript with TXT, SRT or VTT export, translation and AI summaries." },
-{ n: "VoiceVibe", u: "https://voicevibe.ai/", b: ["fm"], d: "Voice assistant for Windows, macOS and Linux (X11) that types what you say into any app, reads text aloud and passes spoken requests to AI chats or agents." }
+{ n: "VoiceVibe", u: "https://voicevibe.ai/", b: ["fm"], d: "Voice assistant for Windows, macOS and Linux (X11) that types what you say into any app, reads text aloud and passes spoken requests to AI chats or agents." },
+{ n: "Knovum", u: "https://github.com/madebyzan/knovum", b: ["f","os"], d: "Desktop workspace that transcribes recordings and video on the machine with Whisper and speaker labels, then turns the transcript into notes, subtitles and voiceovers." }
 ]},
 { id: "tts", name: "Speech — Synthesis (TTS)", tools: [
 { n: "Aflorithmic", u: "https://www.aflorithmic.ai", b: ["p","api"], d: "Professional audio, voice, sound and music to scale." },

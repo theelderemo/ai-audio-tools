@@ -7,9 +7,9 @@
 [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
 [![Last Commit](https://img.shields.io/github/last-commit/theelderemo/ai-audio-tools?style=flat&color=blue)](https://github.com/theelderemo/ai-audio-tools/commits/main)
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen?style=flat)](https://github.com/theelderemo/ai-audio-tools/pulls)
-![Tools](https://img.shields.io/badge/tools%20listed-176-blueviolet?style=flat)
+![Tools](https://img.shields.io/badge/tools%20listed-183-blueviolet?style=flat)
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&center=true&width=600&lines=The+go-to+list+for+AI+audio+tools.;176+tools+across+15+categories.;Open+to+contributions.)](https://github.com/DenverCoder1/readme-typing-svg)
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&center=true&width=600&lines=The+go-to+list+for+AI+audio+tools.;183+tools+across+15+categories.;Open+to+contributions.)](https://github.com/DenverCoder1/readme-typing-svg)
 
 **[Browse the interactive index ↗](https://theelderemo.github.io/ai-audio-tools/)**
 
@@ -93,6 +93,7 @@
 - [SongUp AI](https://www.songupai.com) ![freemium](https://img.shields.io/badge/freemium-4a3500?style=flat-square) ![api](https://img.shields.io/badge/API-0d2b45?style=flat-square) - Web app that writes and sings full songs with vocals in 76 languages from a prompt, your own lyrics or a hummed melody, plus free browser tools for mastering, auto-tune and key/BPM detection.
 - [Aimusicgen](https://aimusicgen.app) ![freemium](https://img.shields.io/badge/freemium-4a3500?style=flat-square) - Browser-based song generator that turns a text description or your own lyrics into a full track with vocals or an instrumental, plus a lyrics generator and an AI song cover tool.
 - [BeatMusic](https://beatmusic.ai) ![freemium](https://img.shields.io/badge/freemium-4a3500?style=flat-square) - AI song maker that turns a short text idea or your own lyrics into a full song with vocals.
+- [Songifted](https://songifted.com/) ![paid](https://img.shields.io/badge/paid-5c1a1a?style=flat-square) - Uses personal memories and a recipient’s name to write lyrics for review and sing a gift song, with an eligible first-time preview and paid full recordings.
 - [MV Buddy](https://mvbuddy.com/) ![paid](https://img.shields.io/badge/paid-5c1a1a?style=flat-square) - AI music-video studio for existing songs, offering Lip-Sync, Performance, Vibe, and Sing & Dance formats with paid credit-based generation.
 
 [↑ Back to top](#quick-navigation)
@@ -103,7 +104,9 @@
 
 - [VRS/A](https://vrsa.app) ![freemium](https://img.shields.io/badge/freemium-4a3500?style=flat-square) - AI-powered lyric writing and music production workstation with multi-model Ghostwriter, Suno integration via browser extension, audio analysis, album art generation, and VRSA Studio.
 - [Lyric Studio](https://www.lyricstudio.co/) ![freemium](https://img.shields.io/badge/freemium-4a3500?style=flat-square) - Mobile-first AI songwriting ecosystem with a lyric editor, AI-generated verse/chorus drafts, rhyme suggestions, and song organization tools.
+- [Punchline](https://punchline.fm) ![freemium](https://img.shields.io/badge/freemium-4a3500?style=flat-square) - Browser rap studio that pairs rhyme and syllable suggestions with a 16-step drum machine and in-browser vocal recording, then exports vertical lyric clips; the writing and drum tools are free and AI song generation uses credits.
 - [LyricsGift](https://lyricsgift.com) ![paid](https://img.shields.io/badge/paid-5c1a1a?style=flat-square) - Web service that writes a personalised AI-generated song from a short story about someone, with every lyric shown for approval before the music is made; sold per song, with free samples to listen to first.
+- [MakeItRap](https://makeitrap.com/) ![freemium](https://img.shields.io/badge/freemium-4a3500?style=flat-square) - Offers a free rap lyric editor and generates paid, template-based rap videos from a name and portrait.
 
 [↑ Back to top](#quick-navigation)
 
@@ -136,6 +139,7 @@
 - [MuzLab](https://muzlab.co/) ![freemium](https://img.shields.io/badge/freemium-4a3500?style=flat-square) - Remove vocals from songs and split drums, bass and other instruments out of music.
 - [Fadr](https://fadr.com/) ![freemium](https://img.shields.io/badge/freemium-4a3500?style=flat-square) - Remove stems, convert to MIDI, and create high-quality remixes and mashups using AI tools.
 - [Saturalabs](https://www.saturalabs.com/) ![paid](https://img.shields.io/badge/paid-5c1a1a?style=flat-square) - Uses text prompts to separate a voice, instrument, or sound effect in audio or video, producing a target track and the remaining mix.
+- [dojotool Vocal Remover](https://dojotool.com/audio/vocal-remover) ![free](https://img.shields.io/badge/free-1a4731?style=flat-square) - Splits a song into an instrumental and an acapella in the browser with the UVR-MDX-NET Voc_FT model, so the file is never uploaded and no account is needed.
 
 [↑ Back to top](#quick-navigation)
 
@@ -149,6 +153,7 @@
 
 ## Plugins & Sample Tools
 
+- [ArkheOS VST Creator](https://arkheos.ai/vst-creator/) ![paid](https://img.shields.io/badge/paid-5c1a1a?style=flat-square) - Windows desktop app that uses AI to design, build and revise VST3 plugins and audition revisions against the original build.
 - [DD Shooter](https://www.sonolisk.com/) ![freemium](https://img.shields.io/badge/freemium-4a3500?style=flat-square) ![paid](https://img.shields.io/badge/paid-5c1a1a?style=flat-square) ![vst](https://img.shields.io/badge/VST-1a3d3d?style=flat-square) - AI-powered drum sample generator using text-conditioned diffusion models to create realistic isolated drum hits with control over drum type, genre, and timbral characteristics.
 - [Samplab](https://samplab.com/) ![paid](https://img.shields.io/badge/paid-5c1a1a?style=flat-square) ![vst](https://img.shields.io/badge/VST-1a3d3d?style=flat-square) - AI VST plugin for granular audio sample editing, enabling note-level pitch manipulation of polyphonic audio with automatic chord progression detection.
 - [Slooply](https://slooply.com/) ![freemium](https://img.shields.io/badge/freemium-4a3500?style=flat-square) - AI-powered sample discovery platform with similarity search, mood/key/BPM filtering, MIDI export, and direct drag-and-drop DAW integration.
@@ -261,6 +266,7 @@
 - [Amberscript](https://www.amberscript.com/en/) ![freemium](https://img.shields.io/badge/freemium-4a3500?style=flat-square) - SaaS solutions that automatically transform audio and video into text and subtitles using speech recognition.
 - [Speaksee](https://speak-see.com/) - Live captions what's being said during in-person group meetings.
 - [Speechmatics](https://www.speechmatics.com/) ![api](https://img.shields.io/badge/API-0d2b45?style=flat-square) ![enterprise](https://img.shields.io/badge/enterprise-2a1a55?style=flat-square) - Autonomous Speech Recognition technology that understands every voice.
+- [Record to Notes](https://recordtonotes.com/) ![freemium](https://img.shields.io/badge/freemium-4a3500?style=flat-square) - Transcribes audio and video in the browser on-device, with an optional paid cloud service.
 - [sonix](https://sonix.ai/) ![freemium](https://img.shields.io/badge/freemium-4a3500?style=flat-square) - Automated transcription in 35+ languages.
 - [Picovoice](https://picovoice.ai/) ![freemium](https://img.shields.io/badge/freemium-4a3500?style=flat-square) ![api](https://img.shields.io/badge/API-0d2b45?style=flat-square) ![open-source](https://img.shields.io/badge/open--source-4a2800?style=flat-square) - End-to-end Edge Voice AI, on-device voice recognition.
 - [BoldVoice](https://www.boldvoice.com/) ![paid](https://img.shields.io/badge/paid-5c1a1a?style=flat-square) - Speak English clearly and confidently.
@@ -273,6 +279,7 @@
 - [Yap Audio to Text](https://yapapp.cc/audio-to-text) ![free](https://img.shields.io/badge/free-1a4731?style=flat-square) - Transcribes audio and video files to text or SRT and VTT subtitles right in the browser, so the files are never uploaded.
 - [GetYouTubeTranscript](https://getyoutubetranscript.com) ![freemium](https://img.shields.io/badge/freemium-4a3500?style=flat-square) ![api](https://img.shields.io/badge/API-0d2b45?style=flat-square) - Turns the captions of a YouTube video into a timestamped transcript with TXT, SRT or VTT export, translation and AI summaries.
 - [VoiceVibe](https://voicevibe.ai/) ![freemium](https://img.shields.io/badge/freemium-4a3500?style=flat-square) - Voice assistant for Windows, macOS and Linux (X11) that types what you say into any app, reads text aloud and passes spoken requests to AI chats or agents.
+- [Knovum](https://github.com/madebyzan/knovum) ![free](https://img.shields.io/badge/free-1a4731?style=flat-square) ![open-source](https://img.shields.io/badge/open--source-4a2800?style=flat-square) - Desktop workspace that transcribes recordings and video on the machine with Whisper and speaker labels, then turns the transcript into notes, subtitles and voiceovers.
 
 [↑ Back to top](#quick-navigation)
 
