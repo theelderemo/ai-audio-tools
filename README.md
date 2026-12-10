@@ -176,6 +176,7 @@
 - [Pex](https://www.pex.com) ![enterprise](https://img.shields.io/badge/enterprise-2a1a55?style=flat-square) ![api](https://img.shields.io/badge/API-0d2b45?style=flat-square) - Music identification and copyright compliance. Audio fingerprinting, cover song identification in large scale.
 - [Is This Song AI](https://isthissongai.app/) ![freemium](https://img.shields.io/badge/freemium-4a3500?style=flat-square) - Checks whether a song was likely made with an AI music generator such as Suno or Udio from a Spotify, Apple Music, Deezer or YouTube link, a song title or an uploaded audio file, and returns Likely AI, Unclear or Likely human with the reasons.
 - [DescribeMusic Music Analyzer](https://describemusic.net/analyze/) ![freemium](https://img.shields.io/badge/freemium-4a3500?style=flat-square) - Upload a track to get a written description of its genre, mood, instruments, BPM and key, plus metadata tags.
+- [Sonus Song to Prompt](https://sonusai.net/en/song-to-prompt) ![freemium](https://img.shields.io/badge/freemium-4a3500?style=flat-square) - Identifies instruments and stylistic traits in a recording and turns them into an editable prompt for making music.
 
 [↑ Back to top](#quick-navigation)
 
