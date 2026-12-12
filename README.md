@@ -94,6 +94,7 @@
 - [Aimusicgen](https://aimusicgen.app) ![freemium](https://img.shields.io/badge/freemium-4a3500?style=flat-square) - Browser-based song generator that turns a text description or your own lyrics into a full track with vocals or an instrumental, plus a lyrics generator and an AI song cover tool.
 - [BeatMusic](https://beatmusic.ai) ![freemium](https://img.shields.io/badge/freemium-4a3500?style=flat-square) - AI song maker that turns a short text idea or your own lyrics into a full song with vocals.
 - [Songifted](https://songifted.com/) ![paid](https://img.shields.io/badge/paid-5c1a1a?style=flat-square) - Uses personal memories and a recipient’s name to write lyrics for review and sing a gift song, with an eligible first-time preview and paid full recordings.
+- [Mirli](https://mirli.app) ![free](https://img.shields.io/badge/free-1a4731?style=flat-square) ![open-source](https://img.shields.io/badge/open--source-4a2800?style=flat-square) - Desktop studio that generates sound effects, music, songs, speech and cloned voices with open models on your own computer, with a multi-track timeline and an MCP server for AI agents.
 
 [↑ Back to top](#quick-navigation)
 
