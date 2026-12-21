@@ -142,11 +142,14 @@
 
 [↑ Back to top](#quick-navigation)
 
+- [SunoPull 12-Stem Splitter](https://sunopull.com/stem-splitter?utm_source=github&utm_medium=ai_audio_tools) ![freemium](https://img.shields.io/badge/freemium-4a3500?style=flat-square) - Browser-based 12-stem separation (vocals, drums, bass, guitar, piano, and multi-instrument buses) plus Suno to MIDI export for DAW co-creation.
+
 ## Mastering, Mixing & Production Analysis
 
 - [Echoteka](https://echoteka.ai) ![freemium](https://img.shields.io/badge/freemium-4a3500?style=flat-square) - Online mastering for AI-generated and home-recorded tracks that removes generator artifacts, hits a streaming loudness target and gives one free master a day.
 - [Prompt Maschine](https://promptmaschine.com/mastering.html) ![freemium](https://img.shields.io/badge/freemium-4a3500?style=flat-square) - Master a finished track on iPhone or iPad with five editable processors, then compare the original and master at matched loudness.
 - [SoundBoost AI](https://soundboostai.com/) ![freemium](https://img.shields.io/badge/freemium-4a3500?style=flat-square) - AI music mastering platform with goal-based controls — specify targets like loudness, warmth, or punch and the engine applies processing automatically.
+- [SunoPull Song Analyzer & Mastering](https://sunopull.com/song-analyzer?utm_source=github&utm_medium=ai_audio_tools) ![freemium](https://img.shields.io/badge/freemium-4a3500?style=flat-square) - Free daily AI song quality/shimmer/LUFS analyzer alongside acoustic de-shimmer humanizer, -14 LUFS mastering, and zero-upload Ed25519 authorship proof.
 
 [↑ Back to top](#quick-navigation)
 
