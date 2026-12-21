@@ -301,6 +301,7 @@
 - [yovoice](https://github.com/leemysw/yovoice) ![free](https://img.shields.io/badge/free-1a4731?style=flat-square) ![open-source](https://img.shields.io/badge/open--source-4a2800?style=flat-square) - Desktop studio for macOS and Windows that runs TTS, voice cloning, song generation and MIDI scoring locally, with no cloud API or per-character fees.
 - [Sitey AI](https://app.sitey.pk/) ![free](https://img.shields.io/badge/free-1a4731?style=flat-square) - Urdu text to speech and WhatsApp voice notes in natural Urdu voices, on the web and in a free Android app.
 - [Ito](https://github.com/lokutor-ai/ito) ![open-source](https://img.shields.io/badge/open--source-4a2800?style=flat-square) - Streaming speech synthesis whose neural model runs on an ESP32-S3 microcontroller with no cloud; code is GPLv3 and the voice weights are non-commercial.
+- [60db](https://60db.ai) ![freemium](https://img.shields.io/badge/freemium-4a3500?style=flat-square) ![api](https://img.shields.io/badge/API-0d2b45?style=flat-square) - Text-to-speech API with 500+ voices in 30 languages, plus speech-to-text, voice cloning and voice agents.
 
 [↑ Back to top](#quick-navigation)
 
