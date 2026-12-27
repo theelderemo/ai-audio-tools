@@ -253,6 +253,7 @@
 
 ## Transcription
 
+- [Lyrics Extractor](https://lyricsextractor.com/) ![freemium](https://img.shields.io/badge/freemium-4a3500?style=flat-square) - Transcribes song vocals in the browser and supports reviewing and exporting lyric text and timings.
 - [Ava](https://www.ava.me) ![freemium](https://img.shields.io/badge/freemium-4a3500?style=flat-square) - Professional and AI-Based Captions for Deaf and HoH (Transcription & Diarization).
 - [verbit](https://verbit.ai/) ![enterprise](https://img.shields.io/badge/enterprise-2a1a55?style=flat-square) - Professional AI-Based Transcription & Captioning.
 - [otter](https://otter.ai/) ![freemium](https://img.shields.io/badge/freemium-4a3500?style=flat-square) - Everything hybrid teams need for productive, collaborative meetings.
