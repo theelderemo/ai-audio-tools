@@ -127,6 +127,7 @@
 - [vocali.se](https://vocali.se/en) ![freemium](https://img.shields.io/badge/freemium-4a3500?style=flat-square) - Separate vocals and music from any song, in seconds.
 - [lalal.ai](https://www.lalal.ai/) ![freemium](https://img.shields.io/badge/freemium-4a3500?style=flat-square) - High-quality stem splitting based on the world's #1 AI-powered technology.
 - [Mirinex](https://mirinex.com/stem-splitter) ![freemium](https://img.shields.io/badge/freemium-4a3500?style=flat-square) - Separates uploaded songs into vocals, drums, bass, guitar, piano and other instruments in a browser, with solo/mute controls, a free preview and paid full-length downloads.
+- [AI Stem Splitter](https://ai-stem-splitter.com/) ![freemium](https://img.shields.io/badge/freemium-4a3500?style=flat-square) - Separates vocals, bass, drums, and other instruments on the user’s device so musicians can solo or mute individual parts for practice.
 - [MusiCraft AI](https://www.musicraft.ai/features/stem-splitter) ![freemium](https://img.shields.io/badge/freemium-4a3500?style=flat-square) - Browser stem splitter with dozens of separation modes for vocals, drums, bass, choir parts and single instruments.
 - [VocalRemover](https://vocalremover.org/) ![free](https://img.shields.io/badge/free-1a4731?style=flat-square) - Separate voice from music out of a song free with powerful AI algorithms.
 - [PhonicMind](https://phonicmind.com/) ![freemium](https://img.shields.io/badge/freemium-4a3500?style=flat-square) - Separate vocals, drums, bass and other instruments out of your songs with HiFi AI.
