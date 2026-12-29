@@ -73,6 +73,7 @@
 - [Tape It](https://tape.it/) ![free](https://img.shields.io/badge/free-1a4731?style=flat-square) - App for songwriting & audio recording.
 - [sessionwire](http://sessionwire.com) ![paid](https://img.shields.io/badge/paid-5c1a1a?style=flat-square) - All-in-one online collaboration platform that delivers a seamless studio experience.
 - [Aflorithmic](https://www.aflorithmic.ai) ![paid](https://img.shields.io/badge/paid-5c1a1a?style=flat-square) ![api](https://img.shields.io/badge/API-0d2b45?style=flat-square) - Professional audio, voice, sound and music to scale.
+- [AI Music Extender](https://aimusicextender.net/) ![freemium](https://img.shields.io/badge/freemium-4a3500?style=flat-square) - Fits an existing track to a video cut by rearranging sections or generating a new ending with paid AI credits.
 - [Audio Design Desk](https://add.app) ![paid](https://img.shields.io/badge/paid-5c1a1a?style=flat-square) - The Audio Solution for Video Editors.
 - [Never Before Heard Sounds](https://heardsounds.com) ![freemium](https://img.shields.io/badge/freemium-4a3500?style=flat-square) - A music studio powered by AI.
 - [NeuralDSP](https://neuraldsp.com) ![paid](https://img.shields.io/badge/paid-5c1a1a?style=flat-square) ![vst](https://img.shields.io/badge/VST-1a3d3d?style=flat-square) - Empowers music players by democratizing the access to world-class sound, through an intuitive software/hardware ecosystem.
