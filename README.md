@@ -246,6 +246,7 @@
 - [Xound](https://xound.io/) ![freemium](https://img.shields.io/badge/freemium-4a3500?style=flat-square) - AI-powered audio enhancements in just one click. Grammarly for audio.
 - [EraseNoise](https://erasenoise.com/) ![freemium](https://img.shields.io/badge/freemium-4a3500?style=flat-square) - Browser tool that cleans noisy speech and lets you hear a short before-and-after preview before exporting the full file.
 - [Diffio AI](https://diffio.ai/) ![freemium](https://img.shields.io/badge/freemium-4a3500?style=flat-square) ![api](https://img.shields.io/badge/API-0d2b45?style=flat-square) - Restores recorded speech in a web app or over an API, taking out background noise, room echo, hum and tape hiss while returning only the voice.
+- [Voxwand](https://voxwand.com) ![freemium](https://img.shields.io/badge/freemium-4a3500?style=flat-square) - iPhone and Android app that takes an English recording, marks the words it is unsure about, and makes them clearer in the speaker's own voice.
 
 [↑ Back to top](#quick-navigation)
 
